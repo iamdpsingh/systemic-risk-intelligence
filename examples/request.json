@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-03T00:00:00Z",
+  "sources": [
+    {
+      "id": "synthetic",
+      "title": "Original synthetic assumptions; not observations",
+      "available_at": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "currency": "USD",
+  "coverage": {
+    "status": "partial",
+    "description": "Three supplied institutions only, unobserved external links unknown",
+    "source_ids": [
+      "synthetic"
+    ]
+  },
+  "institutions": [
+    {
+      "id": "A",
+      "capital": "100",
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "id": "B",
+      "capital": "50",
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "id": "C",
+      "capital": "40",
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "exposures": [
+    {
+      "creditor": "B",
+      "debtor": "A",
+      "amount": "60",
+      "lgd": "1",
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "creditor": "C",
+      "debtor": "B",
+      "amount": "50",
+      "lgd": "1",
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "creditor": "A",
+      "debtor": "C",
+      "amount": "10",
+      "lgd": "1",
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "shocks": [
+    {
+      "id": "A",
+      "loss": "100",
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "single_node_stress": true
+}

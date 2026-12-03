@@ -1,0 +1,3 @@
+# Local v0.1 acceptance gate
+
+Defined before implementation, 2026-12-03 (Asia/Kolkata). Require locked Python 3.12/3.13 lint/format and >=90% statement coverage, independent hand-calculated cases, baseline identity, monotonic/sensitivity and order invariance where applicable, malformed/incomplete/future-known evidence rejection, actual installed CLI reproduction with redacted errors, dependency audit, wheel/source build and package MIT metadata. Benchmark: 100 synthetic example operations under 15,000 ms; record environment. Verify the actual 62→63→55 CLI adapter and the previous sixty-component workflow before batch completion. No live trades or production deployment.
